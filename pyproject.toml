@@ -1,0 +1,14 @@
+[project]
+name = "holiday-api"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.141.1",
+    "holidays>=0.105",
+]
+[tool.fastapi]
+entrypoint = "holiday_api.main:app"
+
+[project.scripts]
+holiday-api = "holiday_api.main:main"
+
